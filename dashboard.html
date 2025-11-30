@@ -4,11 +4,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dashboard - Conection</title>
+  <title>Tu próximo empleo empieza aquí.</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  
 </head>
 <body class="bg-white text-gray-700">
   <!-- Fondo animado -->
@@ -17,9 +18,9 @@
     <div class="absolute w-[40rem] h-[40rem] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 glow-effect rounded-full opacity-30 blur-3xl"></div>
   </div>
 
-  <header class="border-b border-gray-200  backdrop-blur-md bg-white/80">
-   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <nav class="flex items-center justify-between h-16">
+  <header class="fixed top-0 w-full z-50 border-b border-gray-200 backdrop-blur-md bg-white/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="flex items-center justify-between h-16">
      <ul class="flex items-center space-x-6 text-sm text-gray-500 font-normal">
       <li>
        <a class="hover:text-gray-900" href="Index.html">
@@ -38,12 +39,12 @@
       </li>
       <li>
        <a class="text-blue-600 font-semibold hover:text-blue-700" href="dashboard.html">
-        Dashboard
+        Formulario de Talentos
        </a>
       </li>
       <li>
        <a class="hover:text-gray-900" href="Alerts.html">
-        Alerta de trabajo
+        Formulario de Empresas
        </a>
       </li>
       <li>
@@ -73,34 +74,72 @@
    </div>
   </header>
 
-  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-12">
+ <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-20">
+
+            <h2 class="text-2xl font-semibold text-white/90 mb-6">
+              Tu próximo empleo empieza aquí.
+            </h2>
+
+
     <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
       <div class="bg-white border rounded-lg p-6 shadow-md">
-        <h2 class="text-xl font-semibold text-gray-800 mb-2">My Applications</h2>
-        <p class="text-sm text-gray-600">You have applied to 8 job offers this week.</p>
+        <h2 class="text-xl font-semibold text-gray-800 mb-2">🔎 Encuentra vacantes reales</h2>
+        <p class="text-sm text-gray-600">Trabajamos con empresas confiables y filtramos empleos falsos.</p>
       </div>
       <div class="bg-white border rounded-lg p-6 shadow-md">
-        <h2 class="text-xl font-semibold text-gray-800 mb-2">Saved Vacancies</h2>
-        <p class="text-sm text-gray-600">You have 5 saved vacancies to apply later.</p>
+        <h2 class="text-xl font-semibold text-gray-800 mb-2">⚡ Postula en segundos</h2>
+        <p class="text-sm text-gray-600">Tu perfil queda listo para aplicar de inmediato.</p>
       </div>
       <div class="bg-white border rounded-lg p-6 shadow-md">
-        <h2 class="text-xl font-semibold text-gray-800 mb-2">Notifications</h2>
-        <p class="text-sm text-gray-600">3 new companies viewed your profile.</p>
+        <h2 class="text-xl font-semibold text-gray-800 mb-2">📩 Recibe notificaciones primero</h2>
+        <p class="text-sm text-gray-600">Te avisamos apenas aparezca una vacante compatible contigo.</p>
       </div>
     </section>
 
+            <div class="bg-white/20 backdrop-blur-lg p-8 rounded-2xl shadow-xl w-full max-w-xl mt-10">
+        <h2 class="text-3xl font-bold text-white mb-2 text-center">Crea tu perfil</h2>
+        <p class="text-blue-100 text-center mb-6">Encuentra vacantes reales, actualizadas y creadas para personas como tú. Regístrate en menos de 30 segundos.</p>
+
+
+        <form class="space-y-4">
+        <div>
+        <label class="text-white font-semibold">Nombre completo</label>
+        <input type="text" class="w-full mt-1 p-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-400" />
+        </div>
+
+
+        <div>
+        <label class="text-white font-semibold">Correo electrónico</label>
+        <input type="email" class="w-full mt-1 p-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-400" />
+        </div>
+
+
+        <div>
+        <label class="text-white font-semibold">Número de teléfono (opcional)</label>
+        <input type="tel" class="w-full mt-1 p-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-400" />
+        </div>
+
+
+        <div>
+        <label class="text-white font-semibold">Subir CV (PDF o Word)</label>
+        <input type="file" class="w-full mt-1 p-3 rounded-lg border border-gray-300 bg-white" />
+        </div>
+
+          <a href="Find_Job.html" class="w-full block text-center bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition-all">
+          Crear mi perfil y ver vacantes
+          </a>
+        </form>
+        </div>
+          
+
     <section class="mt-10">
       <h3 class="text-lg font-semibold text-gray-900 mb-4">Recent Activity</h3>
-      <ul class="space-y-3">
-        <li class="bg-gray-50 border rounded-md px-4 py-3 text-sm text-gray-700 shadow-sm">You applied for the position of Frontend Developer at Freepik</li>
-        <li class="bg-gray-50 border rounded-md px-4 py-3 text-sm text-gray-700 shadow-sm">You saved the Graphic Designer vacancy at Canva</li>
-        <li class="bg-gray-50 border rounded-md px-4 py-3 text-sm text-gray-700 shadow-sm">Your profile was viewed by Microsoft</li>
-      </ul>
+
     </section>
   </main>
 
 
-  <footer class="mt-12 border-t border-gray-200 py-6 text-center text-sm text-gray-500  backdrop-blur-md bg-white/80">
+  <footer class="fixed inset-x-0 bottom-0 bg-gray-200 py-4 text-center mt-12 border-t border-gray-200 py-6 text-center text-sm text-gray-500  backdrop-blur-md bg-white/80">
     © 2025 Conection. All rights reserved.
   </footer>
 </body>
